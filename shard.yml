@@ -1,0 +1,10 @@
+name: ara3268
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Woodcarving Technique Coach — builds a timed step-by-step session plan for woodcarving practice, with rest blocks (ARA 3268, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3268:
+    main: src/main.cr
